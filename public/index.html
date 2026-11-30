@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Claude Repo Manager</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><circle cx='4' cy='4' r='2.5' fill='%23d97757'/><circle cx='4' cy='12' r='2.5' fill='%23d97757'/><circle cx='12' cy='8' r='2.5' fill='%23d97757'/><path d='M4 6v4M6 11.5 10 9' stroke='%23d97757' stroke-width='1.5' fill='none'/></svg>">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#/">Claude Repo Manager</a>
+    <span class="root" id="root-label"></span>
+    <span class="spacer"></span>
+    <span id="claude-active"></span>
+    <a href="#/activity" class="nav">Activity log</a>
+    <a href="#/settings" class="nav">Settings</a>
+  </header>
+  <div class="layout">
+    <aside class="sidebar">
+      <div class="sidebar-head">
+        <input id="repo-filter" type="search" placeholder="Filter repos…" aria-label="Filter repositories">
+        <button class="icon" data-act="refreshRepos" title="Refresh repo list" aria-label="Refresh repo list">⟳</button>
+      </div>
+      <nav id="repo-list" class="repo-list" aria-label="Repositories"></nav>
+    </aside>
+    <main id="main" class="main"></main>
+  </div>
+  <div id="toasts" class="toasts" aria-live="polite"></div>
+  <dialog id="modal"><div id="modal-body"></div></dialog>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

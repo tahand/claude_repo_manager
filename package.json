@@ -1,0 +1,22 @@
+{
+  "name": "claude-repo-manager",
+  "version": "0.1.0",
+  "description": "Local web portal for managing a folder of GitHub repos with git, GitHub (gh) and Claude Code, with a full transaction log.",
+  "type": "module",
+  "main": "src/server.js",
+  "bin": {
+    "claude-repo-manager": "src/server.js"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test \"test/**/*.test.js\""
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "dependencies": {
+    "cross-spawn": "^7.0.6",
+    "express": "^5.1.0"
+  }
+}
